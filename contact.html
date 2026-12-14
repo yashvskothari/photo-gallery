@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact · The Unposted</title>
+  <script>
+    try { var t = localStorage.getItem("photos_theme");
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact">
+  <header class="page-head page-head-centered">
+    <h1>Contact</h1>
+    <p>For a question about a photograph, a thought to share, or simply to say hello.</p>
+  </header>
+
+  <main class="card contact-page-card">
+    <p class="lead">I’d be glad to hear from you.</p>
+    <p class="contact-intro">You can find me through any of the links below. Choose whichever is most convenient.</p>
+    <ul class="contact-list" id="contact-list"></ul>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="photos/manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

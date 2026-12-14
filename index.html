@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Unposted · Photographs</title>
+  <script>
+    try { var t = localStorage.getItem("photos_theme");
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="profile">
+    <div class="avatar" aria-hidden="true">Y</div>
+    <div class="profile-text">
+      <h1 id="handle">The Unposted</h1>
+      <p id="bio"></p>
+      <p class="counts" id="counts"></p>
+    </div>
+  </header>
+
+  <div class="hero-actions">
+    <a class="btn primary" href="gallery.html">Open the gallery</a>
+    <a class="btn" href="gallery.html#discover">Surprise me ↗</a>
+    <a class="btn" href="about.html">About</a>
+    <a class="btn" href="contact.html">Contact</a>
+  </div>
+  <h2 class="section-title">Latest albums</h2>
+  <main id="grid" class="grid"></main>
+  <div class="more"><a class="btn primary" href="gallery.html">See all albums →</a></div>
+
+  <script src="config.js"></script>
+  <script src="photos/manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

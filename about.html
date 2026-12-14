@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>About · The Unposted</title>
+  <script>
+    try { var t = localStorage.getItem("photos_theme");
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark"); } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="about">
+  <header class="page-head page-head-centered">
+    <h1>About</h1>
+    <p>A little about the person behind the photographs.</p>
+  </header>
+
+  <main class="card about-card">
+    <div class="avatar" aria-hidden="true">Y</div>
+    <h2 id="handle"></h2>
+    <p class="lead" id="bio"></p>
+    <div class="about-copy" id="about-text"></div>
+    <p class="counts" id="counts"></p>
+    <a class="btn primary" href="gallery.html">Explore the gallery</a>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="photos/manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
