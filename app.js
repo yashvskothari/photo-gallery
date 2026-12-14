@@ -23,7 +23,7 @@ function toggleMenu() {
   document.body.insertAdjacentHTML("afterbegin", `
     <header class="site-nav" id="site-nav">
       <div class="nav-inner">
-        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">${SITE_HANDLE[0].toUpperCase()}</span>${SITE_HANDLE}</a>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">${"Y"}</span>${SITE_HANDLE}</a>
         <nav class="nav-links" aria-label="Main">${links}</nav>
         ${THEME_BTN}
         <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
